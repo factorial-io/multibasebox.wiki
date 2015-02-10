@@ -11,8 +11,7 @@ Clone a project into the projects folder (please adjust the path and repo)
     $ git checkout https://github.com/yourproject/yourproject.git multibasebox/projects/yourproject
 
 Example fabfile.yaml
-
-# needs works
+(needs works)
 
 Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
     $ vagrant up
