@@ -6,7 +6,7 @@ Checkout this repository to e.g. multibasebox
 
     $ git checkout https://github.com/stmh/multibasebox.git 
 
-Clone a project into the projects folder (please adjust the path and repo)
+Clone a project (lets call it "yourproject") into the projects folder (please adjust the path and repo)
 
     $ git checkout https://github.com/yourproject/yourproject.git multibasebox/projects/yourproject
 
@@ -20,10 +20,13 @@ Every time after adding a new project you will need to update your /etc/hosts by
 
 When using our full stack you would need to create a docker instance in the multibasebox. Multibasebox will handle the port forwarding using haproxy automatically.
 
-In your projects folder
+In your projects/yourproject folder
 
+    $ git submodule init
+    $ git submodule update
     $ fab config:mbb docker:run
 
+ 
 Even after the terminal is ready you will need to wait an initial 15 - 30 seconds until your instance is up and running. You can follow the magic by this command
 
     $ fab config:mbb docker:ps 
