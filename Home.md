@@ -19,7 +19,8 @@ Every time after adding a new project you will need to update your /etc/hosts by
 
 When using our full stack you would need to create a docker instance in the multibasebox. Multibasebox will handle the port forwarding using hproxy automatically.
 
-In your projects folder:
+In your projects folder
+
     $ fab config docker:run
 
 Even after the terminal is ready you will need to wait an initial 15 - 30 seconds until your instance is up and running. You can follow the magic by this command
