@@ -15,8 +15,6 @@ Clone a project (lets call it "yourproject") into the projects folder (please ad
 
 Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
 
-    $ git submodule init
-    $ git submodule update
     $ vagrant up
     $ vagrant provision
 
