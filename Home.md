@@ -14,6 +14,7 @@ Clone a project into the projects folder (please adjust the path and repo)
 (needs works)
 
 Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
+
     $ vagrant up
     $ vagrant provision
 
