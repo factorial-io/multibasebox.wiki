@@ -13,6 +13,8 @@ Clone a project (lets call it "yourproject") into the projects folder (please ad
 ### Example fabfile.yaml
 (needs works)
 
+Make sure the directory name where this repository exists is mentioned correctly in fabfile.yaml, in the key hosts > mbb > docker > proejectFolder
+
 Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
 
     $ vagrant up
