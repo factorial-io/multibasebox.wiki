@@ -2,9 +2,10 @@ Welcome to the multibasebox wiki!
 
 ## Installing a new project into Multibasebox
 
-Checkout this repository to e.g. multibasebox
+You can use our scaffolding tool for creating a new project: https://github.com/MuschPusch/generator-jaMann
+If you prefer to do it manually see the following steps:
 
-    $ git checkout https://github.com/stmh/multibasebox.git 
+Multibasebox should be installed 
 
 Clone a project (lets call it "yourproject") into the projects folder (please adjust the path and repo)
 
