@@ -17,8 +17,7 @@ Make sure the directory name where this repository exists is mentioned correctly
 
 Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
 
-    $ vagrant up
-    $ vagrant provision
+    $ vagrant hostmanager
 
 When using our full stack you would need to create a docker instance in the multibasebox. Multibasebox will handle the port forwarding using haproxy automatically.
 
