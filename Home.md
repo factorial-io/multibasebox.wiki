@@ -2,7 +2,8 @@ Welcome to the multibasebox wiki!
 
 ## Installing a new project into Multibasebox
 
-You can use our scaffolding tool for creating a new project: https://github.com/factorial-io/generator-jaMann
+You can use our scaffolding tool for creating a new project: 
+https://github.com/factorial-io/generator-jaMann
 
 If you prefer to do it manually see the following steps:
 
