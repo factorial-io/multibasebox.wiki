@@ -3,9 +3,8 @@ Welcome to the multibasebox wiki!
 ## Installing a new project into Multibasebox
 
 You can use our scaffolding tool for creating a new project: https://github.com/MuschPusch/generator-jaMann
-If you prefer to do it manually see the following steps:
 
-Multibasebox should be installed 
+If you prefer to do it manually see the following steps:
 
 Clone a project (lets call it "yourproject") into the projects folder (please adjust the path and repo)
 
@@ -47,6 +46,5 @@ Or by visiting multibasebox.dev:1936 which will show the state of the haproxy fo
 The naming convention for Multibasebox projects in the yaml file is 'mbb' so running a fabalicous command would be done in the projects/yourprojectfolder like this:
 
     $ fab config:mbb <command>
-
 
 
