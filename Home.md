@@ -29,7 +29,7 @@ In your projects/yourproject folder
     $ fab config:mbb docker:run
 
  
-Even after the terminal is ready you will need to wait an initial 15 - 30 seconds until your instance is up and running. You can follow the magic by this command
+You can follow the magic by this command.
 
     $ fab config:mbb docker:ps 
 
