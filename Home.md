@@ -14,18 +14,12 @@ Clone a project (lets call it "yourproject") into the projects folder (please ad
 ### Example fabfile.yaml
 (needs works)
 
-Make sure the directory name where this repository exists is mentioned correctly in fabfile.yaml, in the key hosts > mbb > docker > proejectFolder
-
-Every time after adding a new project you will need to update your /etc/hosts by running in your multibasebox folder
-
-    $ vagrant hostmanager
+Make sure the directory name where this repository exists is mentioned correctly in fabfile.yaml, in the key hosts > mbb > docker > projectFolder
 
 When using our full stack you would need to create a docker instance in the multibasebox. Multibasebox will handle the port forwarding using haproxy automatically.
 
 In your projects/yourproject folder
 
-    $ git submodule init
-    $ git submodule update
     $ fab config:mbb docker:run
 
  
